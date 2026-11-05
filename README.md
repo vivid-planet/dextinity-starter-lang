@@ -1,1 +1,1 @@
-# comet-starter-lang
+# dextinity-starter-lang
