@@ -20,6 +20,7 @@
   "header.overview": "Overview",
   "header.subMenu.arialLabel": "Submenu of {name}",
   "header.subMenu.closeButton": "Close submenu of {name}",
+  "mediaBlock.playVideo": "Play video",
   "mediaGalleryBlock.ariaLabel": "Media gallery",
   "notFound.pageNotFound": "Page not found.",
   "notFound.returnHome": "Return home",
